@@ -298,6 +298,8 @@ The IoT tool is not a beacon and it is an inventory and access plane. It speaks 
 
 ## IoT console (0net-IoT)
 
+`(12/03/26) - Updated to include more protocol support`
+
 <img src="https://i.ibb.co/Q765Mx2t/iot.png">
 
 A Tk desktop application for managing IoT and embedded gear, routers, switches, APs, cameras, printers, NAS, UPS, PLC/SCADA front ends. This plane probes, classifies, geolocates and opens terminals. It stores what it finds encrypted at rest and shares cleanly with a second operator to enable the user to further track, exploit and build upon IoT devices.
